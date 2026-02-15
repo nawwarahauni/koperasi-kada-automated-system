@@ -54,22 +54,34 @@ The system follows a layered architecture with separation between presentation l
 - Statement & Status Email Notification
 - Reporting & Dashboard
 
-## Documentation
+## Project Management & Workflow
 
-Project progress and task management were handled using GitHub Project Kanban Board: [**Group 6 Project Board** ](https://github.com/users/lixinneo04/projects/16)
+Project progress and task management were recorded using GitHub Project Kanban Board:
+
+Semester 2
+- [**Group 1 SAD Project Board**](https://github.com/users/AlifFathi/projects/8)
+  
+Semester 3
+- [**Group 6 Project Board** ](https://github.com/users/lixinneo04/projects/16)
+
+## Documentation
 
 All detailed documentation is compiled into structured PDF files included in this repository.
 
 Documentation includes:
 
+Semester 2
+- [System Analysis & Design (SAD)](./docs/SAD.pdf)
+  
+Semester 3
 - [System Proposal](./docs/Proposal.pdf)
-- [System Analysis & Design (SAD)](./docs/SAD.pdf)  
 - [Software Requirement Specification (SRS)](./docs/SRS.pdf)  
 - [Software Design Document (SDD)](./docs/SDD.pdf)  
 - [System Testing Document (STD)](./docs/STD.pdf)  
 - [Conceptual Database Design](./docs/CDD.pdf)
 - [Logical Database Design](./docs/LDD.pdf)  
-- [System Development Technology Documentation](./docs/SDT.pdf)  
+- [System Development Technology Documentation](./docs/SDT.pdf)
+- [User Manual](./docs/manual.pdf) 
 
 ## Expected Impact
 
