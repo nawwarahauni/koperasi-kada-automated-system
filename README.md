@@ -114,7 +114,8 @@ This project was developed collaboratively by **Synapse**.
 | Member  | Modules / Use Cases | Description |
 |---------|-------------------|------------|
 | **Auni** | Statement Report & Financial Tracking Module (UC07, UC08, UC09) | Developed transaction management, statement generation, reporting, and email notifications. |
+| **Farra** | Loan Application & Membership Termination Module (UC04, UC05, UC10) | Developed loan application submission, automated loan/dividend calculations, and membership termination module. |
 | **Safiya** | Membership Application Module (UC01, UC02) | Implemented login, membership form submission, and form review functionality. |
 | **Dayang** | Approval Module (UC03, UC06, UC11) | Handled membership and loan approval workflows, and membership termination approvals. |
-| **Farra** | Loan Application & Membership Termination Module (UC04, UC05, UC10) | Developed loan application submission, automated loan/dividend calculations, and membership termination module. |
+
 
