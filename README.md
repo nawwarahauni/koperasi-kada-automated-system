@@ -31,7 +31,7 @@ An automated system is needed to improve efficiency, accuracy, and member satisf
 
 The system consists of 7 main modules:
 
-![Use Case Diagram](./images/usecase-diagram.png)
+![Use Case Diagram](./docs/usecase-diagram.png)
 
 ## Tech Stack
 
@@ -80,7 +80,8 @@ Semester 2
   
 Semester 3
 - [System Proposal](./docs/Proposal.pdf)
-- [Software Requirement Specification (SRS)](./docs/SRS.pdf)  
+- [Software Requirement Specification (SRS)](./docs/SRS.pdf)
+- [Software Requirement Specification (Agile Version)](./docs/SRS-Agile.pdf)   
 - [Software Design Document (SDD)](./docs/SDD.pdf)  
 - [System Testing Document (STD)](./docs/STD.pdf)  
 - [Conceptual Database Design](./docs/CDD.pdf)
@@ -111,5 +112,3 @@ This project was developed collaboratively by **Synapse**.
 | **Farra** | Loan Application & Membership Termination Module (UC04, UC05, UC10) | Developed loan application submission, automated loan/dividend calculations, and membership termination module. |
 | **Safiya** | Membership Application Module (UC01, UC02) | Implemented login, membership form submission, and form review functionality. |
 | **Dayang** | Approval Module (UC03, UC06, UC11) | Handled membership and loan approval workflows, and membership termination approvals. |
-
-
