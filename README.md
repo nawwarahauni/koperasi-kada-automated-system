@@ -31,7 +31,9 @@ An automated system is needed to improve efficiency, accuracy, and member satisf
 
 The system consists of 7 main modules:
 
-<img src="./docs/usecase-diagram.png" width="600"/>
+<div align="center">
+  <img src="./docs/usecase-diagram.png" width="600"/>
+</div>
 
 ## Tech Stack
 
