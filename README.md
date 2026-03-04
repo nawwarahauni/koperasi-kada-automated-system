@@ -33,12 +33,6 @@ The system consists of 7 main modules:
 
 ![Use Case Diagram](./images/usecase-diagram.png)
 
-## System Architecture
-
-The system follows a layered architecture with separation between presentation layer, business logic, and database layer.
-
-![System Architecture](./images/system-architecture.png)
-
 ## Tech Stack
 
 - Frontend: HTML, CSS, JavaScript  
@@ -53,6 +47,23 @@ The system follows a layered architecture with separation between presentation l
 - Automated Financial Calculations
 - Statement & Status Email Notification
 - Reporting & Dashboard
+
+## Local Setup
+1. Install [XAMPP](https://www.apachefriends.org/)
+2. Start **Apache** and **MySQL** from the XAMPP Control Panel
+3. Extract the project zip into `C:\xampp\htdocs\`
+4. Open phpMyAdmin (`http://localhost/phpmyadmin`)
+5. Create a database named `db_kada`
+6. Import the `db_kada.sql` file from the project folder
+7. Copy `config.example.php` and rename it to `config.php`:
+```php
+   <?php
+   define('SMTP_EMAIL', 'your-email@gmail.com');
+   define('SMTP_PASSWORD', 'your-app-password');
+   ?>
+```
+8. Fill in your credentials for the email configuration in `config.php`
+9. Navigate to `http://localhost/wbl-kada/`
 
 ## Project Management & Workflow
 
