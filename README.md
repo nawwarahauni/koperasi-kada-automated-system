@@ -89,7 +89,7 @@ Semester 3
 - [Conceptual Database Design](./docs/CDD.pdf)
 - [Logical Database Design](./docs/LDD.pdf)  
 - [System Development Technology Documentation](./docs/SDT.pdf)
-- [User Manual](./docs/manual.pdf) 
+- [User Manual](https://docs.google.com/document/d/1Yb0SaKP-mDoNJFxK3126jTCohpcI-p7MQaZOkQqCqh4/edit?usp=sharing)) 
 
 ## Expected Impact
 
